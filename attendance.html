@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Attendly | Student Attendance</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="attendance.css">
+</head>
+<body>
+
+  <!-- Top bar with college name -->
+  <header class="navbar">
+    <div class="brand">
+      <div class="logo">A</div>
+      <div>
+        <h1>ABC College of Engineering</h1>
+        <span>Attendance Portal</span>
+      </div>
+    </div>
+    <div class="date" id="today"></div>
+  </header>
+
+  <main class="container">
+
+    <!-- Welcome -->
+    <section class="welcome">
+      <h2>Today's Attendance</h2>
+      <p>Add your students and mark who is present or absent.</p>
+    </section>
+
+    <!-- Stats -->
+    <section class="stats">
+      <div class="stat">
+        <div class="stat-icon blue">👥</div>
+        <div>
+          <p class="stat-number" id="total">0</p>
+          <p class="stat-label">Total Students</p>
+        </div>
+      </div>
+      <div class="stat">
+        <div class="stat-icon green">✔</div>
+        <div>
+          <p class="stat-number" id="present">0</p>
+          <p class="stat-label">Present</p>
+        </div>
+      </div>
+      <div class="stat">
+        <div class="stat-icon red">✖</div>
+        <div>
+          <p class="stat-number" id="absent">0</p>
+          <p class="stat-label">Absent</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Add student -->
+    <section class="card add-card">
+      <input type="text" id="name" placeholder="Enter student name..." maxlength="40">
+      <button class="add-btn" onclick="addStudent()">+ Add Student</button>
+    </section>
+    <p class="error" id="error"></p>
+
+    <!-- Student list -->
+    <section class="card">
+      <div class="list-header">
+        <h3>Student List</h3>
+      </div>
+      <div id="list"></div>
+      <p class="empty" id="empty">No students yet. Add your first student above 👆</p>
+    </section>
+
+  </main>
+
+  <script src="attendance.js"></script>
+</body>
+</html>
